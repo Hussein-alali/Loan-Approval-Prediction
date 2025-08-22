@@ -80,7 +80,7 @@ This project is licensed for educational and personal use.
 
 ---
 
-## 🙋‍♀️ Author
+## 🙋 Author
 
 **Hussein Abdalrhman Alali Alhlal**  
 Computer Engineer | Data & AI Enthusiast
